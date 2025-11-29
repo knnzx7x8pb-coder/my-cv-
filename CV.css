@@ -1,0 +1,187 @@
+:root{
+  --main-bg: #4E483D;     
+  --accent: #C2B29F;      
+  --light: #DED8D0;      
+  --rose: #D8C0B3;        
+  --soft-pink: #E8D8D0;   
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.cv {
+  width: 800px;
+  background-color: var(--main-bg);
+  color: #fff;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 40px;
+  background-color: var(--accent); 
+  color: #4E483D;
+}
+
+.photo {
+  width: 120px;
+  height: 120px;
+  background-color: var(--rose);
+  border-radius: 50%;
+  border: 4px solid var(--light);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  padding-top: 20px;
+}
+
+
+.initial{
+  font-size: 80px;
+  font-weight: bold;
+  color: #4E483D;
+  font-family: "Monotype Corsiva", serif;
+}
+
+
+.subtitle{
+  font-size: 1.1em;
+  margin-top: 5px;
+  color: #4E483D;
+  font-style: italic;
+}
+.sub{
+  font-size: 1.1em;
+  margin-top: 5px;
+  color: #fffffea9;
+  
+}
+.name-title {
+  font-family: 'Monotype Corsiva',sans-serif;
+  font-size: 2.8em;
+  font-weight: bold;
+  margin: 0;
+  color: #4E483D;
+}
+
+.main{
+  display: flex;
+}
+
+.left-column {
+  flex: 1; 
+  background-color: var(--main-bg); 
+  padding: 20px 40px;
+}
+
+.right-column {
+  flex: 1.5; 
+  background-color: var(--accent); 
+  color: #4E483D;
+  padding: 20px 40px;
+}
+
+.section-block {
+  margin-bottom: 35px;
+  padding: 20px;
+  background-color: var(--rose);
+  border-radius: 22px;
+  transition: 0.3s;
+}
+
+.section-block:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.right-column .section-block {
+  background-color: var(--soft-pink);
+  color: #4E483D;
+  font-size: 17px;
+}
+
+h3 {
+  font-size: 1.6em;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 5px;
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #4E483D; 
+}
+
+.left-column h3 {
+  color: #4E483D; 
+  border-bottom-color: #fff;
+}
+
+.job-entry, .edu-entry {
+  margin-bottom: 15px;
+  color: #4E483D; 
+  font-size: 20px;
+
+}
+
+.job-entry h4, .edu-entry h4 {
+  font-family: 'Monotype Corsiva',sans-serif;
+  margin: 0;
+  font-size: 1.4em;
+  font-weight: bold;
+}
+
+.company-date {
+  margin: 5px 0 5px 0;
+  font-size: 0.9em;
+  font-style: italic;
+  opacity: 0.8;
+   
+
+}
+
+.description {
+  font-size: 0.9em;
+  color: #fff;
+}
+
+.skills-list {
+  list-style: none;
+  padding: 0;
+}
+
+.skills-list li {
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+}
+.social-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.social-links a {
+  text-decoration: none;
+  font-size: 18px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon {
+  width: 25px;
+  height: 25px;
+}
